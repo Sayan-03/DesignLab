@@ -1,0 +1,26 @@
+GPU TLB Covert Channel — Experiment Report
+===========================================
+
+Experiment ID : 20260417_142346_1776438179
+GPU           : NVIDIA H100 NVL
+Seed          : 1776438179
+Message bits  : 256
+Probe iters   : 1
+Threshold     : 102924 cycles
+Eviction ways : 16
+
+--- Results ---
+Bit errors    : 124 / 256
+BER           : 0.484375 (48.44%)
+Elapsed       : 2891.51 ms
+Bandwidth     : 88.54 bps
+
+--- Data ---
+Sent          : 6EBC5A80E6B9A33D09D7F8AB4633F9D95D07DB04A816608A0A748385F29AE50C
+Received      : 0000000000000000000000000000000000000000000000000000000000000000
+
+--- Latency Statistics ---
+Overall mean  : 0.0 cycles (std 0.0)
+Bit-0 mean    : 0.0 cycles (eviction expected)
+Bit-1 mean    : 0.0 cycles (no eviction expected)
+Threshold     : 102924 cycles

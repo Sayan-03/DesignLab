@@ -1,0 +1,15 @@
+experiment    : prime_probe
+timestamp     : 20260417_142202
+seed          : 1776439235
+gpu           : NVIDIA H100 NVL
+compute_cap   : 9.0
+num_sms       : 132
+clock_mhz     : 1785
+vram_mb       : 95319
+repeat        : 30
+warmup        : 5
+max_pages     : 16384
+msg_bits      : 256
+probe_iters   : 5
+page_size     : 4096
+l3_tlb_ways   : 16

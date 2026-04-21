@@ -1,0 +1,12 @@
+Prime+Probe Validation Summary
+==============================
+
+Seed        : 1776439235
+Trials      : 90
+TLB ways    : 16
+
+No-victim   : mean=112.0  std=0.0 cycles
+With-victim : mean=112.0  std=0.0 cycles
+Delta       : 0.0 cycles  (0.0%)
+
+Conclusion  : Weak separation — may need tuning or different eviction set.

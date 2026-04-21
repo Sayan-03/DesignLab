@@ -1,0 +1,15 @@
+experiment    : data_leakage
+timestamp     : 20260417_132742
+seed          : 1776434760
+gpu           : NVIDIA H100 NVL
+compute_cap   : 9.0
+num_sms       : 132
+clock_mhz     : 1785
+vram_mb       : 95319
+repeat        : 20
+warmup        : 5
+max_pages     : 4096
+msg_bits      : 256
+probe_iters   : 5
+page_size     : 4096
+l3_tlb_ways   : 16
